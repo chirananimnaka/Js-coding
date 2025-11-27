@@ -1,0 +1,92 @@
+/******************************************************
+ * 🔥 HOISTING IN JAVASCRIPT — FULL EXAMPLE FILE
+ * You can run this directly in NextLeap.app
+ ******************************************************/
+
+/*----------------------------------------------------
+ 🟦 TITLE 1: Hoisting with var
+----------------------------------------------------*/
+console.log("Example 1: var");
+console.log(x);  // undefined
+var x = 10;
+console.log("After assignment:", x);
+console.log("------------------------------\n");
+
+
+/*----------------------------------------------------
+ 🟩 TITLE 2: Hoisting with let
+----------------------------------------------------*/
+console.log("Example 2: let");
+try {
+  console.log(y);  // ReferenceError
+} catch (error) {
+  console.log("Error:", error.message);
+}
+let y = 20;
+console.log("After declaration:", y);
+console.log("------------------------------\n");
+
+
+/*----------------------------------------------------
+ 🟧 TITLE 3: Hoisting with const
+----------------------------------------------------*/
+console.log("Example 3: const");
+try {
+  console.log(z);  // ReferenceError
+} catch (error) {
+  console.log("Error:", error.message);
+}
+const z = 30;
+console.log("After declaration:", z);
+console.log("------------------------------\n");
+
+
+/*----------------------------------------------------
+ 🟥 TITLE 4: Function Declaration Hoisting
+----------------------------------------------------*/
+console.log("Example 4: Function Declaration");
+greet(); // Works!
+
+function greet() {
+  console.log("Hello from greet()!");
+}
+console.log("------------------------------\n");
+
+
+/*----------------------------------------------------
+ 🟪 TITLE 5: Function Expression Hoisting
+----------------------------------------------------*/
+console.log("Example 5: Function Expression");
+try {
+  sayHello(); // TypeError
+} catch (error) {
+  console.log("Error:", error.message);
+}
+
+var sayHello = function () {
+  console.log("Hello from sayHello function expression!");
+};
+sayHello();
+console.log("------------------------------\n");
+
+
+/*----------------------------------------------------
+ 🟫 TITLE 6: Arrow Function Hoisting
+----------------------------------------------------*/
+console.log("Example 6: Arrow Function");
+try {
+  welcome(); // ReferenceError
+} catch (error) {
+  console.log("Error:", error.message);
+}
+
+const welcome = () => {
+  console.log("Welcome from the arrow function!");
+};
+welcome();
+console.log("------------------------------\n");
+
+
+/******************************************************
+ END OF FILE
+******************************************************/
